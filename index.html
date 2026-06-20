@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#005288">
+    <title>國中成語練習</title>
+    <link rel="manifest" href="./manifest.json">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./data.js" defer></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">成</span>
+          <div>
+            <h1>國中成語練習</h1>
+            <p id="scheduleSummary">16 週課程</p>
+          </div>
+        </div>
+        <div class="selectors" aria-label="週次與組別">
+          <div class="selector-group">
+            <span>週次</span>
+            <div id="weekPicker" class="button-picker" role="group" aria-label="選擇週次"></div>
+          </div>
+          <div class="selector-group">
+            <span>組次</span>
+            <div id="groupPicker" class="button-picker compact" role="group" aria-label="選擇組次"></div>
+          </div>
+        </div>
+      </header>
+
+      <main id="main" class="main" tabindex="-1"></main>
+
+      <nav class="bottom-nav" aria-label="主要功能">
+        <button type="button" data-view="learn" class="nav-item active">學習</button>
+        <button type="button" data-view="quiz" class="nav-item">測驗</button>
+        <button type="button" data-view="dashboard" class="nav-item">Dashboard</button>
+        <button type="button" data-view="data" class="nav-item">資料</button>
+      </nav>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <div id="feedback" class="feedback" aria-hidden="true"></div>
+  </body>
+</html>
